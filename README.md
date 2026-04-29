@@ -27,6 +27,19 @@ vanilla/
    └─ service/
 ```
 
+## Cómo ejecutar el proyecto
+1. Clona el repositorio:
+   `git clone https://github.com/MaxRo89/JSONPLACEHOLDER-FRONTEND.git`
+2. Entra a la carpeta del proyecto:
+   `cd JSONPLACEHOLDER-FRONTEND`
+3. Instala las dependencias:
+   `npm install`
+4. Inicia el servidor de desarrollo:
+   `npm run dev`
+5. Abre en el navegador la URL que muestra Vite (normalmente `http://localhost:5173`).
+
+También puedes generar una versión de producción con `npm run build` y previsualizarla con `npm run preview`.
+
 ## Datos del estudiante
 - Nombre del estudiante: Rosendo Maximiliano Rodriguez Alvarado
 - Nombre del profesor: Jesus Alejandro Flores
