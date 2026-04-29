@@ -44,6 +44,12 @@ También puedes generar una versión de producción con `npm run build` y previs
 - Nombre del estudiante: Rosendo Maximiliano Rodriguez Alvarado
 - Nombre del profesor: Jesus Alejandro Flores
 
+## Materia
+
+Desarrollo de Aplicaciones con biblioteca JS
+
+
+
 ## Conclusión
 Este proyecto cumple con el objetivo de mostrar cómo consumir una API externa y presentar sus datos en una interfaz web clara y organizada, aplicando JavaScript puro, estructura modular y buenas prácticas básicas de desarrollo frontend.
 
