@@ -42,6 +42,7 @@ También puedes generar una versión de producción con `npm run build` y previs
 
 ## Datos del estudiante
 - Nombre del estudiante: Rosendo Maximiliano Rodriguez Alvarado
+- Ricardo José Chable Montero
 - Nombre del profesor: Jesus Alejandro Flores
 
 ## Materia
